@@ -1,6 +1,5 @@
 <div align="center">
-  <!-- Ganti URL ini dengan gambar banner buatanmu sendiri yang di-upload ke repo rafliatha -->
-  <img src="sman.gif" alt="Rafli Athallah Banner" width="100%" />
+  <img src="deadpool.gif" alt="Rafli Athallah Banner" width="100%" />
 
   <h1>Hi there, I'm Rafli 👋</h1>
   <p><b>Building things with AI/ML & Full-Stack Web</b></p>
